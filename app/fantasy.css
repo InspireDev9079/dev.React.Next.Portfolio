@@ -1,0 +1,258 @@
+:root {
+  --page: #eae2d6;
+  --ink: #221b27;
+  --muted: #615667;
+  --violet: #6d4ab4;
+  --paper: #fff9ef;
+  --plum: #201629;
+  --shadow: 0 24px 45px -27px #56395a6b, 0 4px 12px #6948670c;
+}
+
+.board {
+  --paper-wash: radial-gradient(ellipse at 88% 8%, #eadcf788, transparent 54%);
+  background: var(--paper-wash), var(--paper);
+  border: 1px solid #fff9;
+  box-shadow: 0 12px 34px -26px #59453e8c;
+}
+.board::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, #7d5e7e20 .65px, transparent .85px) 0 0 / 7px 7px;
+  mask-image: linear-gradient(132deg, transparent 31%, #0007 58%, #000 100%);
+}
+.board .bh {border-bottom: 1px solid #8b718627; padding-bottom: 14px}
+.board .bh a {gap: 12px}
+.b-hero {
+  --paper-wash: radial-gradient(ellipse at 72% 44%, #e8d8fb 0%, transparent 52%),
+    radial-gradient(ellipse at 91% 92%, #f4cbb4c4, transparent 48%),
+    radial-gradient(ellipse at 18% 103%, #dcd2ef, transparent 46%);
+}
+.b-about {--paper-wash: radial-gradient(ellipse at 47% 65%, #eddbf5, transparent 62%)}
+.b-phil {--paper-wash: radial-gradient(ellipse at 23% 22%, #f8dbca, transparent 55%), radial-gradient(ellipse at 78% 55%, #e4d9f8, transparent 58%)}
+.b-skill {--paper-wash: radial-gradient(ellipse at 21% 68%, #e6d9f5, transparent 56%), radial-gradient(ellipse at 83% 5%, #f7e0d0, transparent 50%)}
+.b-proc {--paper-wash: radial-gradient(ellipse at 78% 17%, #dcebe0, transparent 60%), radial-gradient(ellipse at 10% 90%, #e8dafa, transparent 50%)}
+.b-work {--paper-wash: radial-gradient(ellipse at 79% 5%, #efd8f5, transparent 59%)}
+.b-c1 {--paper-wash: radial-gradient(ellipse at 56% 34%, #e9d6fa, transparent 63%), radial-gradient(ellipse at 92% 90%, #f8d9cd, transparent 55%)}
+.b-c2 {--paper-wash: radial-gradient(ellipse at 25% 48%, #daeadc, transparent 63%), radial-gradient(ellipse at 87% 93%, #f6e2c9, transparent 58%)}
+.b-exp {
+  --paper-wash: radial-gradient(ellipse at 75% 34%, #57416b 0%, transparent 63%),
+    radial-gradient(ellipse at 15% 95%, #3a285b, transparent 54%);
+  --paper: var(--plum);
+  border-color: #594769;
+}
+.b-ct {--paper-wash: radial-gradient(ellipse at 75% 45%, #ebdbfa, transparent 52%), radial-gradient(ellipse at 15% 94%, #f6daca, transparent 48%)}
+.glass, .cell {border-color: #fffdf7}
+.cell .thumb {box-shadow: inset 0 0 30px #f5ecff78}
+.steps .glass {border-color: #fff; box-shadow: var(--shadow)}
+.nav-in {gap: clamp(10px, 1.4vw, 22px); background: #fffaf2e8}
+.nav .who {margin-right: auto}
+.nav .nav-resume {background: #f0e5fb; color: #452c69; border-color: #dbc5f2; padding-inline: 14px}
+.nav .nav-resume:hover, .contact-resume:hover {background: #e5d2fb}
+.nav .nav-contact {padding-inline: 17px}
+.hero-g {grid-template-columns: minmax(0, .88fr) minmax(0, 1.25fr); gap: 8px}
+.hero-t {padding-bottom: clamp(80px, 9vw, 135px)}
+.h1 {font-size: clamp(55px, 6.5vw, 106px)}
+.hero-actions {gap: 14px; align-items: center}
+.hero-actions .resume-primary {
+  gap: 13px;
+  min-height: 63px;
+  padding: 9px 22px 9px 15px;
+  text-align: left;
+  background: linear-gradient(145deg,#352044,#593477);
+  color: #fff9f0;
+  border: 1px solid #9869bb;
+  box-shadow: 0 10px 22px #46256846, inset 0 1px #ffffff4d;
+}
+.resume-primary svg {
+  width: 31px;
+  height: 31px;
+  padding: 6px;
+  border-radius: 50%;
+  background: #ffffff22;
+}
+.resume-primary small {display: block; margin-top: 3px; color: #f0ddff; font-size: 11px; font-weight: 500}
+.hero-actions .resume-primary:hover {background: linear-gradient(145deg,#48235d,#694290); box-shadow: 0 12px 27px #46256861}
+.hero-actions .work-link {border-color: #8d759966; background: #fffaf48c}
+.contact-resume {margin-top: 20px; border-color: #d7c4ec; background: #f0e5fb; color: #452c69}
+
+.workshop {margin: 0; height: clamp(485px, 48vw, 730px); min-width: 0}
+.workshop-glow {
+  position: absolute;
+  inset: 3% -2% 8%;
+  background: radial-gradient(ellipse at 50% 55%, #fffcf0, #f0e1fe 48%, #f4cfc15e 66%, transparent 74%);
+}
+.workshop-orbit {
+  position: absolute;
+  inset: 14% 1% 17%;
+  border: 1px solid #7d5aa25c;
+  box-shadow: 0 0 0 12px #fff9, 0 0 0 13px #a489bc31;
+  border-radius: 50%;
+  transform: rotate(-12deg);
+  mask-image: linear-gradient(110deg,#000,transparent 74%);
+}
+.workshop-art {position: absolute; inset: 2% -8% 3% -8%; z-index: 1; display: flex; align-items: end; justify-content: center; pointer-events: none}
+.workshop-art img {width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 16px 22px #49256027)}
+.workshop-code {position: absolute; z-index: 3; top: 9%; left: -2%; width: 16em; --r: -7deg; --t: 8s; box-shadow: 0 16px 24px #49256038}
+.workshop-code pre {font-size: .75em}
+.workshop-stack {position: absolute; z-index: 3; right: 1%; top: 10%; display: flex; gap: 9px; transform: rotate(8deg)}
+.workshop-stack .ic {
+  width: clamp(31px, 3.4vw, 49px);
+  border-radius: 26%;
+  box-shadow: inset 0 2px 4px #fff7, inset 0 -4px 4px #1d122644, 0 6px 12px #46304e43;
+  animation: workshop-float 4.8s ease-in-out infinite;
+}
+.workshop-stack .ic:nth-child(2) {animation-delay:-1.4s}
+.workshop-stack .ic:nth-child(3) {animation-delay:-2.8s}
+.workshop-stack img {width: 48%; height: auto}
+@keyframes workshop-float {50% {transform: translateY(-7px) rotate(-6deg)}}
+.workshop-caption {position: absolute; z-index: 3; right: 0; top: 31%; color: #654b77; font: 600 clamp(17px, 2vw, 29px)/1 var(--hand); transform: rotate(7deg)}
+.workshop-caption span {display: block; text-align: right; margin-top: 7px}
+
+@media (max-width: 1180px) {
+  .nav .nav-contact {display: none}
+}
+@media (max-width: 980px) {
+  .hero-g {grid-template-columns: 1fr}
+  .hero-t {padding-bottom: 0}
+  .workshop {width: min(100%, 660px); margin-inline: auto; height: clamp(385px, 75vw, 560px)}
+  .workshop-art {inset: 2% -5% 3%}
+  .workshop-code {left: 0}
+}
+@media (max-width: 640px) {
+  .nav .nav-resume {margin-left: auto; min-height: 40px}
+  .h1 {font-size: clamp(43px, 12vw, 70px)}
+  .hero-actions {gap: 9px}
+  .hero-actions .resume-primary {min-height: 56px; padding: 8px 14px 8px 10px}
+  .hero-actions .work-link {padding-inline: 14px}
+  .workshop {height: clamp(245px, 84vw, 420px)}
+  .workshop-code, .workshop-caption {display: none}
+  .workshop-art {inset: 7% -10% 0}
+  .workshop-stack {top: 5%; right: 0; gap: 5px}
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: Caveat;
+  src: url("/fonts/caveat-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/fonts/playfair-display-latin-wght-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+/* Cream editorial boards with a layered portrait and project previews. */
+:root {--paper:#fdf7eb; --page:#e7ded0}
+.board {border-radius: 24px}
+.b-hero {
+  --paper-wash: radial-gradient(ellipse at 70% 44%, #eadcfa 0%, transparent 55%),
+    radial-gradient(ellipse at 89% 80%, #ffdccb 0%, transparent 39%),
+    radial-gradient(ellipse at 1% 100%, #e8dcf4, transparent 51%);
+}
+.b-hero .bh, .board .bh {border-bottom-color:#b19e8638}
+.b-hero .silk {z-index: 2; height: clamp(94px, 13vw, 180px)}
+.hero-g {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap: 16px}
+.hero-t {padding-bottom: clamp(60px, 9vw, 140px)}
+.h1 {font-size:clamp(50px,6.75vw,108px)}
+.h1 .ln:nth-child(2)>span {padding-left:.16em}
+.editorial-hero {height:clamp(485px,49vw,690px)}
+.editorial-hero .workshop-glow {inset: 9% 7% 10% 2%; background:radial-gradient(ellipse at 50% 55%,#fff8e9,#e7d2fa 55%,transparent 73%)}
+.editorial-hero .workshop-orbit {inset:15% 13% 19% 9%; transform:rotate(-19deg); box-shadow:0 0 0 10px #fff5,0 0 0 11px #9a74bc31}
+.editorial-hero .workshop-art {inset:4% -5% 7% -5%; z-index:1}
+.editorial-hero .workshop-art img {filter:drop-shadow(12px 4px 21px #795da437)}
+.editorial-hero .workshop-code {left:0; top:12%; width:15em; --r:-9deg}
+.editorial-hero .workshop-stack {top:12%; right:0}
+.editorial-hero .workshop-caption {top:32%; right:1%}
+.hero-preview {
+  position:absolute;
+  z-index:4;
+  display:block;
+  background:#fffaf2;
+  border:1px solid #fff;
+  border-radius:14px;
+  padding:7px;
+  box-shadow:0 15px 28px #6b4e683b;
+  text-decoration:none;
+  transform:rotate(var(--tilt));
+  transition:transform .22s ease;
+}
+.hero-preview:hover,.hero-preview:focus-visible {transform:rotate(0) translateY(-5px)}
+.preview-assist {width:clamp(115px,14vw,205px);left:0;bottom:13%;--tilt:-9deg}
+.preview-homecare {width:clamp(96px,11vw,150px);right:0;bottom:11%;--tilt:10deg}
+.preview-art {
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  height:clamp(54px,8vw,112px);
+  border-radius:8px;
+  background:linear-gradient(140deg,#e6d7fb,#ffdfeb);
+  padding:7px;
+}
+.preview-homecare .preview-art {background:linear-gradient(140deg,#d5e9dc,#f2ebd6)}
+.preview-art svg {display:block; width:100%;height:100%;min-height:0}
+.preview-label {display:flex;justify-content:space-between;gap:5px;padding:5px 2px 1px;font-size:clamp(10px,1vw,13px);font-weight:700;line-height:1.2}
+
+.b-about {--paper-wash:radial-gradient(ellipse at 48% 59%,#e8d9f0,transparent 57%),radial-gradient(ellipse at 88% 8%,#efe0c9,transparent 51%)}
+.b-about .arch {
+  height:clamp(380px,41vw,560px);
+  border-radius:48% 48% 20px 20px / 34% 34% 20px 20px;
+  background:radial-gradient(ellipse at 45% 40%,#fff7e9,#e1ccef 74%);
+  box-shadow:inset 0 0 0 8px #fff7,0 15px 30px #6a4e7126;
+}
+.b-about .ab-c .glass {border-radius:17px}
+.b-about .ab-c .glass:last-child {background:#f6edffb8}
+.editorial-philosophy {grid-template-columns:minmax(0,.75fr) minmax(0,1.26fr) minmax(0,.92fr);gap:clamp(18px,2vw,34px)}
+.editorial-philosophy .words {font-size:clamp(39px,4.65vw,75px)}
+.philosophy-portrait {display:grid;align-content:center;justify-items:center;margin:0 auto;min-height:0;height:clamp(325px,37vw,525px)}
+.philosophy-portrait .blob {inset:9% 6% 12%;border-radius:50%;background:radial-gradient(ellipse,#fff7e2,#ebd7f6 62%,transparent 72%)}
+.philosophy-portrait > img {position:relative;z-index:1;width:auto;max-width:100%;height:clamp(270px,32vw,440px);object-fit:contain;filter:drop-shadow(0 10px 17px #74518533)}
+.philosophy-portrait figcaption {position:relative;z-index:1;margin-top:8px;color:#644a79;white-space:normal;text-align:center}
+.b-proc .steps .glass {background:linear-gradient(155deg,#fffaf1,#f7ecfb);border-radius:15px}
+.b-proc .steps .glass:nth-child(even) {background:linear-gradient(155deg,#fffaf1,#e9f1e5)}
+.b-work .wk {border-radius:17px;background:#fffaf2}
+.b-work .wk .th {border-radius:12px 12px 8px 8px}
+.b-work .wk .lap,.b-work .wk .phn {filter:drop-shadow(0 10px 11px #45324132)}
+.b-work .filters button {border-color:#b9a48f65}
+.b-work .filters button[aria-pressed=true] {background:#55386c;border-color:#55386c}
+.b-c1 .dev,.b-c2 .dev {filter:drop-shadow(0 18px 24px #6749812b)}
+.b-exp {--paper-wash:radial-gradient(ellipse at 74% 27%,#604370,transparent 53%),radial-gradient(ellipse at 14% 97%,#48326a,transparent 55%)}
+@media(max-width:980px){
+  .hero-g,.editorial-philosophy {grid-template-columns:1fr}
+  .hero-t {padding-bottom:0}
+  .editorial-hero {height:clamp(380px,75vw,560px)}
+  .editorial-hero .workshop-art {inset:2% -2% 7%}
+  .philosophy-portrait {height:auto;padding:12px 0 26px}
+  .philosophy-portrait > img {height:clamp(275px,65vw,420px)}
+}
+@media(max-width:640px){
+  .h1 {font-size:clamp(43px,12vw,70px)}
+  .editorial-hero {height:clamp(285px,92vw,440px)}
+  .editorial-hero .workshop-art {inset:2% -8% 8%}
+  .editorial-hero .workshop-stack {top:4%;right:0}
+  .hero-preview {padding:5px;border-radius:10px}
+  .preview-assist {left:-1%;bottom:8%;width:97px}
+  .preview-homecare {right:0;bottom:6%;width:82px}
+  .preview-art {padding:4px;height:49px}
+  .preview-label {font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-preview {transition:none}
+}

@@ -133,22 +133,289 @@ export function Hero() {
               From idea to interface <span>✧</span>
             </p>
             <a className="hero-preview preview-assist" href="#assistnity">
-              <span className="preview-art preview-art-text" aria-hidden="true">Case study</span>
+              <span className="preview-art">
+                <svg
+                  className="ui"
+                  viewBox="0 0 320 200"
+                  aria-hidden="true"
+                  aria-label="Assistnity landing page"
+                >
+                  <rect width="320" height="200" className="kf" />
+                  <circle cx="18" cy="16" r="6" className="v" />
+                  <rect
+                    x="30"
+                    y="12"
+                    width="40"
+                    height="7"
+                    rx="3.5"
+                    className="br"
+                  />
+                  <rect
+                    x="250"
+                    y="9"
+                    width="56"
+                    height="14"
+                    rx="7"
+                    className="nk"
+                  />
+                  <text x="20" y="58" fontSize="20" className="tb">
+                    Automate the
+                  </text>
+                  <text x="20" y="82" fontSize="20" className="tb">
+                    busywork.
+                  </text>
+                  <rect
+                    x="20"
+                    y="94"
+                    width="150"
+                    height="6"
+                    rx="3"
+                    className="br"
+                  />
+                  <rect
+                    x="20"
+                    y="106"
+                    width="110"
+                    height="6"
+                    rx="3"
+                    className="br"
+                  />
+                  <rect
+                    x="20"
+                    y="122"
+                    width="70"
+                    height="22"
+                    rx="11"
+                    className="v"
+                  />
+                  <text
+                    x="55"
+                    y="137"
+                    fontSize="9.5"
+                    textAnchor="middle"
+                    className="wt tb"
+                  >
+                    Start free
+                  </text>
+                  <rect
+                    x="196"
+                    y="40"
+                    width="108"
+                    height="104"
+                    rx="12"
+                    className="pa"
+                  />
+                  <rect
+                    x="206"
+                    y="52"
+                    width="40"
+                    height="22"
+                    rx="6"
+                    className="k"
+                  />
+                  <rect
+                    x="256"
+                    y="78"
+                    width="40"
+                    height="22"
+                    rx="6"
+                    className="k"
+                    stroke="#7b5cf0"
+                  />
+                  <rect
+                    x="214"
+                    y="110"
+                    width="40"
+                    height="22"
+                    rx="6"
+                    className="k"
+                  />
+                  <path d="M246 63h18v15M276 100v4l-38 6" className="ln" />
+                  <rect
+                    x="20"
+                    y="160"
+                    width="86"
+                    height="28"
+                    rx="8"
+                    className="vt"
+                  />
+                  <rect
+                    x="116"
+                    y="160"
+                    width="86"
+                    height="28"
+                    rx="8"
+                    className="pt"
+                  />
+                  <rect
+                    x="212"
+                    y="160"
+                    width="92"
+                    height="28"
+                    rx="8"
+                    className="ot"
+                  />
+                </svg>
+              </span>
               <span className="preview-label">
                 Assistnity <span aria-hidden="true">→</span>
               </span>
             </a>
             <a className="hero-preview preview-homecare" href="#homecare">
-              <span className="preview-art preview-art-screenshot">
-                <img
-                  className="project-shot-img"
-                  src="/img/projects/homecare.webp"
-                  alt=""
-                  width="630"
-                  height="465"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <span className="preview-art">
+                <svg
+                  className="ui"
+                  viewBox="0 0 180 340"
+                  aria-hidden="true"
+                  aria-label="HomeCare Toolbox caregiver view"
+                >
+                  <rect width="180" height="340" className="kf" />
+                  <rect
+                    x="66"
+                    y="8"
+                    width="48"
+                    height="12"
+                    rx="6"
+                    className="nk"
+                  />
+                  <text x="16" y="46" fontSize="16" className="tb">
+                    Today
+                  </text>
+                  <text x="16" y="62" fontSize="10" className="mu">
+                    Tuesday, 3 visits
+                  </text>
+                  <rect
+                    x="16"
+                    y="74"
+                    width="148"
+                    height="26"
+                    rx="13"
+                    className="pa"
+                  />
+                  <rect
+                    x="18"
+                    y="76"
+                    width="72"
+                    height="22"
+                    rx="11"
+                    className="nk"
+                  />
+                  <text
+                    x="54"
+                    y="91"
+                    fontSize="9.5"
+                    textAnchor="middle"
+                    className="wt tb"
+                  >
+                    Caregiver
+                  </text>
+                  <text
+                    x="127"
+                    y="91"
+                    fontSize="9.5"
+                    textAnchor="middle"
+                    className="mu"
+                  >
+                    Coordinator
+                  </text>
+                  <g>
+                    <rect
+                      x="16"
+                      y="112"
+                      width="148"
+                      height="58"
+                      rx="12"
+                      className="mt"
+                    />
+                    <text x="28" y="132" fontSize="11" className="tb">
+                      9:00 Morning visit
+                    </text>
+                    <rect
+                      x="28"
+                      y="140"
+                      width="80"
+                      height="6"
+                      rx="3"
+                      className="kf"
+                    />
+                    <rect
+                      x="112"
+                      y="148"
+                      width="40"
+                      height="14"
+                      rx="7"
+                      className="m"
+                    />
+                    <text
+                      x="132"
+                      y="158"
+                      fontSize="8"
+                      textAnchor="middle"
+                      className="wt tb"
+                    >
+                      Done
+                    </text>
+                  </g>
+                  <g>
+                    <rect
+                      x="16"
+                      y="180"
+                      width="148"
+                      height="58"
+                      rx="12"
+                      className="ot"
+                    />
+                    <text x="28" y="200" fontSize="11" className="tb">
+                      13:00 In-service
+                    </text>
+                    <rect
+                      x="28"
+                      y="208"
+                      width="70"
+                      height="6"
+                      rx="3"
+                      className="kf"
+                    />
+                    <rect
+                      x="112"
+                      y="216"
+                      width="40"
+                      height="14"
+                      rx="7"
+                      className="o"
+                    />
+                    <text
+                      x="132"
+                      y="226"
+                      fontSize="8"
+                      textAnchor="middle"
+                      className="wt tb"
+                    >
+                      Next
+                    </text>
+                  </g>
+                  <g>
+                    <rect
+                      x="16"
+                      y="248"
+                      width="148"
+                      height="58"
+                      rx="12"
+                      className="pa"
+                    />
+                    <text x="28" y="268" fontSize="11" className="tb">
+                      18:00 Evening visit
+                    </text>
+                    <rect
+                      x="28"
+                      y="276"
+                      width="76"
+                      height="6"
+                      rx="3"
+                      className="br"
+                    />
+                  </g>
+                </svg>
               </span>
               <span className="preview-label">
                 HomeCare Toolbox <span aria-hidden="true">→</span>

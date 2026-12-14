@@ -118,7 +118,31 @@ export function Contact() {
               </svg>
               Download Resume
             </a>
-            <p className="sig">Sonu</p>
+            <svg
+              className="signature-mark"
+              viewBox="0 0 248 82"
+              role="img"
+              aria-label="Sonu, handwritten portfolio mark"
+              fill="none"
+              stroke="currentColor"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path
+                strokeWidth="2.45"
+                d="M12 62C5 59 8 48 19 39 37 24 72 13 98 12c12-.5 18 3 11 8-10 8-49 12-58 23-4 5 17 2 25 4 12 3 4 12-7 18-15 8-37 9-50 4-8-3 1-16 18-23m44 15c10-6 14-16 22-17 8-2 5 10 0 14-6 4-10 3-8-2 3-10 12-12 15-10 7 3 12-2 17-6 2-2 5-5 6-4 2 2-6 14-7 20 6-8 17-22 24-22 5 1-4 12-1 15 5 3 14-5 21-12 5-5 9-10 11-9 2 2-9 15-6 18 4 4 24-7 36-15 6-4 11-8 17-9"
+              />
+              <path
+                d="M24 76C58 73 111 59 149 50c33-8 65-15 88-16"
+                strokeWidth="1.25"
+                opacity=".72"
+              />
+              <path
+                d="M57 76c32-7 82-17 149-25"
+                strokeWidth=".8"
+                opacity=".45"
+              />
+            </svg>
           </div>
         </div>
         <div className="foot">

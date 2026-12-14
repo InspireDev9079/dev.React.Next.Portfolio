@@ -31,8 +31,8 @@ export function Work() {
           </div>
           <p className="lead">
             8+ products shipped across three companies, plus one I built on my
-            own. Product UI previews are recreated for presentation; every
-            project link opens its live product.
+            own. Illustrative UI previews are labeled; project links open
+            the relevant website or repository.
           </p>
         </div>
         <div className="filters" role="group" aria-label="Filter projects">
@@ -447,8 +447,8 @@ export function Work() {
                 </p>
                 <ul className="chips">
                   <li>React</li>
-                  <li>Redux</li>
-                  <li>Next.js</li>
+                  <li>Vite</li>
+                  <li>Redux Toolkit</li>
                 </ul>
                 <div className="lk">
                   <a href="#homecare">Case study ↓</a>
@@ -1213,6 +1213,77 @@ export function Work() {
                     rel="noopener"
                   >
                     Live site ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div
+            className={selection === null ? "cell" : "cell in pop"}
+            data-cat="web"
+            hidden={!matches("web")}
+            data-rv=""
+          >
+            <article className="wk tilt" id="property-portal">
+              <div
+                className="th"
+                style={
+                  {
+                    "--g": "linear-gradient(140deg,#d7ebe4,#e7def9)",
+                  } as CSSProperties
+                }
+              >
+                <div className="lap">
+                  <div className="sc">
+                    <svg
+                      className="ui"
+                      viewBox="0 0 320 200"
+                      role="img"
+                      aria-label="Illustration of a property listing interface, not a screenshot"
+                    >
+                      <rect width="320" height="200" className="kf" />
+                      <text x="20" y="29" fontSize="14" className="tb">
+                        Glitz Property Portal
+                      </text>
+                      <rect x="20" y="43" width="280" height="23" rx="6" className="br" />
+                      {[20, 116, 212].map((x, index) => (
+                        <g key={x} transform={`translate(${x} 79)`}>
+                          <rect width="88" height="92" rx="8" className="kf" />
+                          <rect x="6" y="6" width="76" height="48" rx="5" className={["mt", "pt", "vt"][index]} />
+                          <path d="M25 36 L43 21 L61 36 V46 H25 Z" className="br" />
+                          <rect x="8" y="63" width="49" height="5" rx="2.5" className="br" />
+                          <rect x="8" y="75" width="36" height="5" rx="2.5" className="br" />
+                        </g>
+                      ))}
+                      <text x="20" y="188" fontSize="10" className="tb">
+                        Illustrative preview
+                      </text>
+                    </svg>
+                  </div>
+                  <div className="bs"></div>
+                </div>
+              </div>
+              <div className="bd">
+                <span className="cat">
+                  Real estate · Glitz Technology · In development
+                </span>
+                <h3>Glitz Property Portal</h3>
+                <p>
+                  I built both sides of this real estate portal: the Next.js
+                  frontend and the NestJS backend.
+                </p>
+                <ul className="chips">
+                  <li>Next.js</li>
+                  <li>NestJS</li>
+                </ul>
+                <div className="lk">
+                  <a
+                    href="https://property.glitztechnology.com/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    Visit project ↗
                   </a>
                 </div>
               </div>

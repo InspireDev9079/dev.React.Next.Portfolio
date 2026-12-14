@@ -407,7 +407,7 @@ export function Homecare() {
                 </div>
                 <div>
                   <dt>Stack</dt>
-                  <dd>React, Redux, Next.js</dd>
+                  <dd>React, Vite, Redux Toolkit</dd>
                 </div>
                 <div>
                   <dt>Users</dt>

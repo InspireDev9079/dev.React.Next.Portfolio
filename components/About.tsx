@@ -111,8 +111,8 @@ export function About() {
                 <li>
                   <b>2025</b>
                   <span>
-                    <strong>Frontend Developer</strong>Glitz Technology Pvt.
-                    Ltd.
+                    <strong>Senior Frontend Developer</strong>Glitz Technology
+                    Pvt. Ltd.
                   </span>
                 </li>
                 <li>

@@ -45,7 +45,7 @@ export function Journey() {
             <p className="yr">
               2025 <span className="now-tag">Now</span>
             </p>
-            <h3>Frontend Developer</h3>
+            <h3>Senior Frontend Developer</h3>
             <p className="co">
               Glitz Technology Pvt. Ltd. · Jan 2025 to present
             </p>
@@ -53,6 +53,10 @@ export function Journey() {
               <li>
                 Own the frontend of Assistnity, HomeCare Toolbox and
                 glitztechnology.com
+              </li>
+              <li>
+                Built the Glitz Property Portal end to end with a Next.js
+                frontend and NestJS backend (in development)
               </li>
               <li>Built the shared React component library</li>
               <li>Raised load speed and Lighthouse scores</li>
